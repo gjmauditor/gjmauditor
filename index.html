@@ -1,0 +1,440 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>G J Morris Internal Auditor (South Wales)</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  /* Layout: left-aligned editorial page. The hero pairs the headline with an auditor's working paper, ticked in red pen. Slate bands break up the paper-white sections. */
+  :root {
+    --bg: #F2F4F2;
+    --surface: #FFFFFF;
+    --fg: #16201D;
+    --muted: #50605B;
+    --line: #D1D9D5;
+    --band: #1E3530;
+    --band-fg: #EAF0EE;
+    --band-muted: #AFC0BA;
+    --pen: #C1272D;
+    --on-pen: #FFFFFF;
+    --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+    --font-body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+    --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0E1513; --surface: #151F1C; --fg: #E4EAE8; --muted: #9DABA6; --line: #2A3833;
+      --band: #0A1210; --band-fg: #E4EAE8; --band-muted: #93A39D; --pen: #F0575C; --on-pen: #1A0B0B;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0E1513; --surface: #151F1C; --fg: #E4EAE8; --muted: #9DABA6; --line: #2A3833;
+    --band: #0A1210; --band-fg: #E4EAE8; --band-muted: #93A39D; --pen: #F0575C; --on-pen: #1A0B0B;
+    color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-body);
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  .wrap {
+    max-width: 1120px;
+    margin-inline: auto;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible {
+    outline: 3px solid var(--pen); outline-offset: 3px; border-radius: 2px;
+  }
+  h1, h2, h3 { font-family: var(--font-display); line-height: 1.12; text-wrap: balance; margin: 0; letter-spacing: -0.01em; }
+  h2 { font-size: clamp(1.8rem, 3.4vw, 2.5rem); font-weight: 700; }
+  h3 { font-size: 1.2rem; font-weight: 650; }
+  p { margin: 0; }
+  .label {
+    font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+  }
+  .btn {
+    display: inline-block; font: 600 1rem var(--font-body); text-decoration: none; cursor: pointer;
+    padding: 0.8rem 1.35rem; border-radius: 3px; border: 2px solid var(--pen);
+    background: var(--pen); color: var(--on-pen);
+  }
+  .btn.ghost { background: transparent; color: var(--fg); border-color: var(--fg); }
+  .btn:hover { filter: brightness(1.08); }
+
+  /* header */
+  header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 2rem; padding-block: 1.25rem; }
+  .brand { text-decoration: none; display: flex; align-items: center; gap: 0.9rem; min-width: 0; }
+  .brand svg { width: 3.6rem; height: 3.6rem; flex: none; display: block; }
+  .brand svg .sq { fill: var(--fg); }
+  .brand svg .gl { fill: var(--bg); font-family: var(--font-display); font-weight: 800; font-size: 21px; letter-spacing: -0.5px; }
+  .brand svg .tk { fill: none; stroke: var(--pen); stroke-width: 5; stroke-linecap: square; stroke-linejoin: miter; }
+  .brand .words { display: flex; flex-direction: column; gap: 0.2rem; min-width: 0; }
+  .brand .name { font-family: var(--font-display); font-weight: 800; font-size: 1.65rem; line-height: 1; letter-spacing: -0.02em; }
+  .brand .role { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); padding-top: 0.3rem; border-top: 2px solid var(--pen); }
+  @media (max-width: 480px) { .brand svg { width: 3rem; height: 3rem; } .brand .name { font-size: 1.35rem; } .brand .role { font-size: 0.64rem; letter-spacing: 0.1em; } }
+  nav { display: flex; flex-wrap: wrap; gap: 0.4rem 1.5rem; font-size: 0.95rem; }
+  nav a { text-decoration: none; color: var(--muted); }
+  nav a:hover { color: var(--fg); text-decoration: underline; text-underline-offset: 4px; }
+
+  /* hero */
+  .hero .wrap { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 3rem; padding-block: 3rem 4.5rem; align-items: center; }
+  .hero h1 { font-size: clamp(2.3rem, 5vw, 3.7rem); font-weight: 800; margin: 0.9rem 0 1.25rem; }
+  .hero .lede { font-size: 1.15rem; color: var(--muted); max-width: 34rem; }
+  .hero .actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 2rem; }
+  .hero .facts { display: flex; flex-wrap: wrap; gap: 0.5rem 1.6rem; margin-top: 2.2rem; padding: 0; list-style: none; font-size: 0.92rem; color: var(--muted); }
+  .hero .facts li::before { content: ""; display: inline-block; width: 0.55em; height: 0.3em; border-left: 2px solid var(--pen); border-bottom: 2px solid var(--pen); transform: rotate(-45deg) translateY(-0.2em); margin-right: 0.6em; }
+
+  /* working paper */
+  .paper {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 2px;
+    box-shadow: 0 1px 0 var(--line), 0 14px 30px -18px rgba(0,0,0,0.35);
+    font-family: var(--font-mono); font-size: 0.82rem; min-width: 0;
+  }
+  .paper-head { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.25rem 1rem; padding: 0.85rem 1.1rem; border-bottom: 2px solid var(--fg); }
+  .paper-head b { font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; }
+  .paper-head span { color: var(--muted); }
+  .row { display: grid; grid-template-columns: 2.6rem minmax(0, 1fr) 2.6rem; align-items: center; gap: 0.5rem; padding: 0.7rem 1.1rem; border-bottom: 1px solid var(--line); line-height: 1.4; }
+  .row .ref { color: var(--muted); }
+  .tick { justify-self: end; width: 1.25rem; height: 0.65rem; border-left: 3px solid var(--pen); border-bottom: 3px solid var(--pen); transform: rotate(-48deg) translate(2px, -2px); }
+  .rec { justify-self: end; width: 1.7rem; height: 1.7rem; border: 2px solid var(--pen); border-radius: 50%; display: grid; place-items: center; color: var(--pen); font-weight: 500; font-size: 0.72rem; }
+  .paper-foot { padding: 0.8rem 1.1rem; color: var(--muted); font-size: 0.75rem; }
+
+  /* sections */
+  section { padding-block: 4.5rem; }
+  .intro { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 1rem 4rem; align-items: end; margin-bottom: 2.75rem; }
+  .intro p { color: var(--muted); max-width: 38rem; }
+  .intro .label { grid-column: 1 / -1; }
+  .band { background: var(--band); color: var(--band-fg); }
+  .band .label, .band .intro p { color: var(--band-muted); }
+
+  .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1.25rem; }
+  .service { background: var(--surface); border: 1px solid var(--line); padding: 1.5rem; display: flex; flex-direction: column; gap: 0.7rem; min-width: 0; }
+  .service p { color: var(--muted); font-size: 0.98rem; }
+  .service .label { color: var(--pen); }
+
+  .checks { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 0 3rem; }
+  .checks li { display: grid; grid-template-columns: 1.6rem minmax(0, 1fr); gap: 0.6rem; padding: 0.95rem 0; border-bottom: 1px solid rgba(255,255,255,0.18); }
+  .checks li::before { content: ""; width: 1rem; height: 0.55rem; border-left: 3px solid var(--pen); border-bottom: 3px solid var(--pen); transform: rotate(-48deg) translate(1px, 2px); }
+  .checks strong { font-weight: 600; display: block; }
+  .checks span { color: var(--band-muted); font-size: 0.93rem; }
+
+  .year { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 0; border-top: 2px solid var(--fg); }
+  .stage { padding: 1.4rem 1.5rem 1.6rem 0; display: flex; flex-direction: column; gap: 0.5rem; min-width: 0; }
+  .stage p { color: var(--muted); font-size: 0.97rem; }
+
+  .split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem; align-items: start; }
+  .councils { display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0; margin: 1.25rem 0 0; list-style: none; }
+  .councils li { border: 1px solid var(--line); background: var(--surface); padding: 0.3rem 0.8rem; font-size: 0.92rem; border-radius: 2px; }
+  .prose p + p { margin-top: 1rem; }
+  .prose p { color: var(--muted); }
+
+  /* readiness checklist */
+  .ready { background: var(--surface); border: 1px solid var(--line); padding: 1.5rem; min-width: 0; }
+  .ready h3 { margin-bottom: 0.3rem; }
+  .ready ul { list-style: none; padding: 0; margin: 1.1rem 0 0; }
+  .ready li { border-top: 1px solid var(--line); }
+  .ready label { display: flex; gap: 0.75rem; align-items: flex-start; padding: 0.7rem 0; cursor: pointer; font-size: 0.98rem; }
+  .ready input { width: 1.15rem; height: 1.15rem; margin-top: 0.25rem; accent-color: var(--pen); flex: none; }
+  .meter { height: 6px; background: var(--line); margin-top: 1rem; }
+  .meter i { display: block; height: 100%; width: 0; background: var(--pen); transition: width .25s; }
+  .count { font-family: var(--font-mono); font-size: 0.85rem; color: var(--muted); margin-top: 0.5rem; }
+
+  /* faq */
+  details { border-top: 1px solid var(--line); }
+  details:last-of-type { border-bottom: 1px solid var(--line); }
+  summary { cursor: pointer; padding: 1.1rem 2rem 1.1rem 0; font-weight: 600; font-size: 1.05rem; list-style: none; position: relative; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; position: absolute; right: 0.2rem; top: 0.9rem; font-family: var(--font-mono); font-size: 1.3rem; color: var(--pen); }
+  details[open] summary::after { content: "\2212"; }
+  details p { color: var(--muted); padding: 0 2rem 1.3rem 0; max-width: 46rem; }
+  .faq { max-width: 52rem; }
+
+  /* contact */
+  .contact-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem; align-items: start; }
+  .contact-card { background: var(--surface); color: var(--fg); padding: 1.75rem; min-width: 0; }
+  .contact-card dl { margin: 0; display: grid; gap: 1.1rem; }
+  .contact-card dt { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  .contact-card dd { margin: 0.15rem 0 0; font-size: 1.1rem; font-weight: 500; overflow-wrap: anywhere; user-select: all; }
+  .copyrow { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; margin-top: 1.5rem; }
+  .copyrow .btn { font-size: 0.95rem; padding: 0.6rem 1.1rem; }
+  #copystate { font-size: 0.9rem; color: var(--muted); }
+  .send-list { margin: 1.1rem 0 0; padding-left: 1.2rem; color: var(--band-muted); }
+  .send-list li { margin-bottom: 0.4rem; }
+
+  footer { padding-block: 2.5rem 3rem; font-size: 0.9rem; color: var(--muted); }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem 2rem; }
+  footer p { max-width: 40rem; }
+
+  @media (max-width: 860px) {
+    .hero .wrap, .split, .contact-grid, .intro { grid-template-columns: minmax(0, 1fr); }
+    .hero .wrap { gap: 2.5rem; padding-block: 2rem 3rem; }
+    .intro { gap: 0.8rem; }
+    section { padding-block: 3.25rem; }
+    .stage { padding-right: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .meter i { transition: none; } }
+</style>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top" id="top" aria-label="G J Morris Internal Auditor (South Wales), home">
+      <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <rect class="sq" x="2" y="2" width="60" height="60"/>
+        <text class="gl" x="32" y="34" text-anchor="middle">GJM</text>
+        <path class="tk" d="M17 46 26 54 47 40"/>
+      </svg>
+      <span class="words" aria-hidden="true">
+        <span class="name">G J Morris</span>
+        <span class="role">Internal Auditor (South Wales)</span>
+      </span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#checks">What I check</a>
+      <a href="#year">The audit year</a>
+      <a href="#prepare">Prepare</a>
+      <a href="#faq">Questions</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <p class="label">Archwilio mewnol i gynghorau cymuned</p>
+        <h1>Independent internal audit for community and town councils in south Wales.</h1>
+        <p class="lede">A clear, proportionate audit of your council's books and controls, finished in time for your Annual Return and written so your clerk and councillors can act on it.</p>
+        <div class="actions">
+          <a class="btn" href="#contact">Request a quote</a>
+          <a class="btn ghost" href="#checks">See what I check</a>
+        </div>
+        <ul class="facts">
+          <li>Independent of your clerk and councillors</li>
+          <li>On site or remote</li>
+          <li>Fixed fee, agreed in advance</li>
+        </ul>
+      </div>
+
+      <div class="paper" role="img" aria-label="Illustrative internal audit working paper showing checks ticked off and one recommendation">
+        <div class="paper-head"><b>Working paper</b><span>Year ended 31 March</span></div>
+        <div class="row"><span class="ref">A1</span><span>Cash book agrees to bank statements</span><span class="tick"></span></div>
+        <div class="row"><span class="ref">A2</span><span>Precept received agrees to council resolution</span><span class="tick"></span></div>
+        <div class="row"><span class="ref">B1</span><span>Payments supported by invoice and minuted approval</span><span class="tick"></span></div>
+        <div class="row"><span class="ref">B2</span><span>VAT reclaimed agrees to records</span><span class="tick"></span></div>
+        <div class="row"><span class="ref">C1</span><span>Asset register reviewed and updated</span><span class="tick"></span></div>
+        <div class="row"><span class="ref">C2</span><span>Risk assessment reviewed and minuted this year</span><span class="rec">R1</span></div>
+        <div class="paper-foot">Illustrative example. A tick means checked and agreed. R1 means a recommendation goes in the report.</div>
+      </div>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="intro">
+        <p class="label">Services</p>
+        <h2>Audit work sized for a community council.</h2>
+        <p>Most councils need one thing done well each year. Some want a second visit, or a look at one area that has been worrying the clerk. I can do either.</p>
+      </div>
+      <div class="services">
+        <article class="service">
+          <p class="label">Every year</p>
+          <h3>Annual internal audit</h3>
+          <p>The year-end audit that supports your Annual Return, finished with a signed internal auditor's report to the council.</p>
+        </article>
+        <article class="service">
+          <p class="label">Mid-year</p>
+          <h3>Interim visit</h3>
+          <p>A check part-way through the year, while there is still time to put right anything the audit would otherwise find.</p>
+        </article>
+        <article class="service">
+          <p class="label">On request</p>
+          <h3>Governance review</h3>
+          <p>Standing orders, financial regulations, delegation and minutes, compared with how the council actually works day to day.</p>
+        </article>
+        <article class="service">
+          <p class="label">On request</p>
+          <h3>Risk and insurance review</h3>
+          <p>Your risk assessment, insurance schedule and asset register, checked for gaps before they cost the council money.</p>
+        </article>
+        <article class="service">
+          <p class="label">On request</p>
+          <h3>Payroll and PAYE check</h3>
+          <p>Clerk and staff pay, pension and HMRC returns, checked against contracts and council approvals.</p>
+        </article>
+        <article class="service">
+          <p class="label">New clerks</p>
+          <h3>Handover support</h3>
+          <p>A new clerk or responsible financial officer gets a plain list of what is in order and what needs attention.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="checks" class="band">
+    <div class="wrap">
+      <div class="intro">
+        <p class="label">What I check</p>
+        <h2>The areas every audit covers.</h2>
+        <p>The scope follows the internal audit section of the Annual Return. Each area is tested against your own records and the council's decisions.</p>
+      </div>
+      <ul class="checks">
+        <li><div><strong>Books of account</strong><span>Properly kept, supported and up to date, with a clear trail from entry to evidence.</span></div></li>
+        <li><div><strong>Bank reconciliations</strong><span>Every account reconciled, with balances agreed to statements at the year end.</span></div></li>
+        <li><div><strong>Budget, precept and reserves</strong><span>Precept set and received as resolved, with reserves that make sense.</span></div></li>
+        <li><div><strong>Payments and VAT</strong><span>Spending approved, supported by an invoice and made under a power the council can rely on.</span></div></li>
+        <li><div><strong>Income and receipts</strong><span>Hall hire, grants, allotment rents and other income recorded in full and banked promptly.</span></div></li>
+        <li><div><strong>Payroll</strong><span>Pay, pension and tax correct, and approved by the council.</span></div></li>
+        <li><div><strong>Assets and insurance</strong><span>Register complete and cover in step with what the council owns and does.</span></div></li>
+        <li><div><strong>Risk management</strong><span>Risks assessed and reviewed, with the review recorded in the minutes.</span></div></li>
+        <li><div><strong>Standing orders and financial regulations</strong><span>Adopted, current and followed, including rules on quotes and contracts.</span></div></li>
+        <li><div><strong>Annual Return figures</strong><span>Every figure agreed back to the accounts before the council signs.</span></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="year">
+    <div class="wrap">
+      <div class="intro">
+        <p class="label">The audit year</p>
+        <h2>No surprises at year end.</h2>
+        <p>Your financial year ends on 31 March. I agree dates with your clerk around your meeting calendar, so the audit never lands on the week of your busiest meeting.</p>
+      </div>
+      <div class="year">
+        <div class="stage"><p class="label">Spring</p><h3>Agree the plan</h3><p>Scope, timetable and fee confirmed in writing, with a list of records I will need.</p></div>
+        <div class="stage"><p class="label">Autumn</p><h3>Interim visit</h3><p>Controls tested on the first half of the year, with findings shared with the clerk straight away.</p></div>
+        <div class="stage"><p class="label">April and May</p><h3>Year-end audit</h3><p>Final figures, bank balances and Annual Return checked once the accounts are ready.</p></div>
+        <div class="stage"><p class="label">Before sign-off</p><h3>Report to the council</h3><p>A short written report with recommendations in priority order, ahead of the Annual Return being approved.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="prepare" style="padding-top:0">
+    <div class="wrap split">
+      <div class="prose">
+        <p class="label">Who I work with</p>
+        <h2 style="margin:0.7rem 0 1.1rem">Councils from the valleys to the coast.</h2>
+        <p>I work with community and town councils, from councils with a part-time clerk and a small precept to larger councils running halls, parks and staff.</p>
+        <p>The internal audit is separate from the external audit carried out by Audit Wales. My job is to help your council reach that stage with sound records and no loose ends.</p>
+        <ul class="councils" aria-label="Areas covered">
+          <li>Cardiff</li><li>Vale of Glamorgan</li><li>Rhondda Cynon Taf</li><li>Merthyr Tydfil</li><li>Caerphilly</li><li>Bridgend</li><li>Neath Port Talbot</li><li>Swansea</li><li>Torfaen</li><li>Blaenau Gwent</li><li>Newport</li><li>Monmouthshire</li>
+        </ul>
+      </div>
+      <div class="ready">
+        <p class="label">Before the audit</p>
+        <h3>Is your council ready?</h3>
+        <p style="color:var(--muted);font-size:0.97rem">Tick off what your clerk already has to hand.</p>
+        <ul id="readyList">
+          <li><label><input type="checkbox" id="r1"> Cash book and bank statements for the year</label></li>
+          <li><label><input type="checkbox" id="r2"> Minutes of every meeting, signed</label></li>
+          <li><label><input type="checkbox" id="r3"> Invoices and payment authorisations</label></li>
+          <li><label><input type="checkbox" id="r4"> Budget and precept resolution</label></li>
+          <li><label><input type="checkbox" id="r5"> Asset register</label></li>
+          <li><label><input type="checkbox" id="r6"> Insurance schedule and certificate</label></li>
+          <li><label><input type="checkbox" id="r7"> Latest risk assessment, with the minute that approved it</label></li>
+          <li><label><input type="checkbox" id="r8"> Standing orders and financial regulations</label></li>
+          <li><label><input type="checkbox" id="r9"> Payroll and PAYE records</label></li>
+        </ul>
+        <div class="meter" aria-hidden="true"><i id="bar"></i></div>
+        <p class="count" id="count" aria-live="polite">0 of 9 ready</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="intro">
+        <p class="label">Questions</p>
+        <h2>Common questions from clerks and councillors.</h2>
+      </div>
+      <div class="faq">
+        <details><summary>Why does our council need an internal auditor?</summary><p>Your council reports on its finances and controls each year in the Annual Return, and the internal audit section is completed by someone independent of the council's finances. It gives councillors confidence in the accounts before they sign.</p></details>
+        <details><summary>Can our clerk or a councillor do the internal audit?</summary><p>They should not. The internal auditor has to be independent of the people who keep the accounts and make the decisions. A neighbouring clerk or a member who signs off payments cannot give that independence.</p></details>
+        <details><summary>How long does an audit take?</summary><p>For a small council it is usually a day or less of my time, plus a short report. Larger councils with staff, halls and several bank accounts take longer. I give you a fixed fee once I know the size of the job.</p></details>
+        <details><summary>Can the audit be done remotely?</summary><p>Yes. Most records can be shared securely and checked remotely, with a visit when the council would prefer one or when paper records need to be seen.</p></details>
+        <details><summary>What happens if you find a problem?</summary><p>The clerk hears first, with a clear explanation and a suggested fix. Anything that needs to be recorded goes into the report to the council, ranked so the urgent points come first. Most findings are tidy-ups, not crises.</p></details>
+        <details><summary>How is the fee worked out?</summary><p>It depends on the council's annual spending, how many bank accounts and staff it has, whether it runs a hall or other facilities, and whether you want an interim visit. You get one fixed fee in writing before any work starts.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="band">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="label">Contact</p>
+        <h2 style="margin:0.7rem 0 1.1rem">Ask for a quote.</h2>
+        <p style="color:var(--band-muted);max-width:30rem">Send a short email and I will reply with a fixed fee and a proposed timetable. It helps to include:</p>
+        <ul class="send-list">
+          <li>Your council's name and county borough</li>
+          <li>Annual precept and total spending last year</li>
+          <li>Number of staff and bank accounts</li>
+          <li>Any facilities you run, such as a hall or allotments</li>
+          <li>Your year-end date and when the Annual Return is due</li>
+        </ul>
+      </div>
+      <div class="contact-card">
+        <dl>
+          <div><dt>Email</dt><dd id="email">gjm.auditor@gmail.com</dd></div>
+          <div><dt>Hours</dt><dd>Monday to Friday, 9am to 5pm</dd></div>
+        </dl>
+        <div class="copyrow">
+          <button class="btn" type="button" id="copy">Copy email address</button>
+          <span id="copystate" role="status"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>G J Morris Internal Auditor (South Wales) provides independent internal audit to community and town councils in south Wales. Internal audit does not replace the external audit carried out by Audit Wales.</p>
+    <p>&copy; 2026</p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var boxes = document.querySelectorAll('#readyList input');
+    var bar = document.getElementById('bar');
+    var count = document.getElementById('count');
+    function update() {
+      var n = 0;
+      boxes.forEach(function (b) { if (b.checked) n++; });
+      bar.style.width = (n / boxes.length * 100) + '%';
+      count.textContent = n === boxes.length
+        ? 'All ' + n + ' ready. Your audit should run smoothly.'
+        : n + ' of ' + boxes.length + ' ready';
+    }
+    boxes.forEach(function (b) { b.addEventListener('change', update); });
+
+    var btn = document.getElementById('copy');
+    var state = document.getElementById('copystate');
+    var email = document.getElementById('email');
+    btn.addEventListener('click', function () {
+      function fallback() {
+        var r = document.createRange();
+        r.selectNodeContents(email);
+        var s = window.getSelection();
+        s.removeAllRanges();
+        s.addRange(r);
+        state.textContent = 'Address selected. Copy it with your keyboard.';
+      }
+      try {
+        navigator.clipboard.writeText(email.textContent.trim()).then(function () {
+          state.textContent = 'Copied';
+        }, fallback);
+      } catch (e) { fallback(); }
+    });
+  })();
+</script>
+
+</body></html>

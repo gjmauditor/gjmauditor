@@ -164,7 +164,7 @@
   .contact-card dd { margin: 0.15rem 0 0; font-size: 1.1rem; font-weight: 500; overflow-wrap: anywhere; user-select: all; }
   .copyrow { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; margin-top: 1.5rem; }
   .copyrow .btn { font-size: 0.95rem; padding: 0.6rem 1.1rem; }
-  #copystate { font-size: 0.9rem; color: var(--muted); }
+  .quoterow .hint { font-size: 0.9rem; color: var(--muted); }
   .send-list { margin: 1.1rem 0 0; padding-left: 1.2rem; color: var(--band-muted); }
   .send-list li { margin-bottom: 0.4rem; }
 
@@ -273,7 +273,7 @@
         <article class="service">
           <p class="label">New clerks</p>
           <h3>Handover support</h3>
-          <p>A new clerk or responsible financial officer gets a plain list of what is in order and what needs attention.</p>
+          <p>A new clerk or responsible financial officer gets a plain list of what is in order and what needs attention. This would take a format very similar to a mid-year interim visit.</p>
         </article>
       </div>
     </div>
@@ -385,9 +385,9 @@
           <div><dt>Email</dt><dd id="email">gjm.auditor@gmail.com</dd></div>
           <div><dt>Hours</dt><dd>Monday to Friday, 9am to 5pm</dd></div>
         </dl>
-        <div class="copyrow">
-          <button class="btn" type="button" id="copy">Copy email address</button>
-          <span id="copystate" role="status"></span>
+        <div class="copyrow quoterow">
+          <a class="btn ghost" id="quote" href="mailto:gjm.auditor@gmail.com?subject=Service%2FQuote%20Request&body=Please%20complete%20the%20Response%20column%20%28or%20type%20after%20each%20colon%29%20and%20send.%0D%0A%0D%0AREQUESTOR%20DETAILS%0D%0A%7C%20Item%20%7C%20Response%20%7C%0D%0A%7C%20Name%20%7C%20%7C%0D%0A%7C%20Role%20%28clerk%2C%20RFO%2C%20councillor%29%20%7C%20%7C%0D%0A%7C%20Email%20%7C%20%7C%0D%0A%7C%20Phone%20%7C%20%7C%0D%0A%7C%20Best%20time%20to%20call%20%7C%20%7C%0D%0A%0D%0ACOUNCIL%20DETAILS%0D%0A%7C%20Item%20%7C%20Response%20%7C%0D%0A%7C%20Council%20name%20%7C%20%7C%0D%0A%7C%20County%20borough%20%7C%20%7C%0D%0A%7C%20Annual%20precept%20%28GBP%29%20%7C%20%7C%0D%0A%7C%20Total%20spending%20last%20year%20%28GBP%29%20%7C%20%7C%0D%0A%7C%20Number%20of%20staff%20%7C%20%7C%0D%0A%7C%20Number%20of%20bank%20accounts%20%7C%20%7C%0D%0A%7C%20Facilities%20run%20%28hall%2C%20allotments%2C%20etc.%29%20%7C%20%7C%0D%0A%7C%20Financial%20year%20end%20%7C%20%7C%0D%0A%7C%20Annual%20Return%20due%20date%20%7C%20%7C%0D%0A%7C%20Preferred%20audit%20dates%20%7C%20%7C%0D%0A%0D%0ASERVICES%20REQUESTED%20%28change%20%5B%20%5D%20to%20%5BX%5D%29%0D%0A%7C%20Tick%20%7C%20Service%20%7C%0D%0A%7C%20%5B%20%5D%20%7C%20Annual%20internal%20audit%20%7C%0D%0A%7C%20%5B%20%5D%20%7C%20Interim%20visit%20%28mid-year%29%20%7C%0D%0A%7C%20%5B%20%5D%20%7C%20Governance%20review%20%7C%0D%0A%7C%20%5B%20%5D%20%7C%20Risk%20and%20insurance%20review%20%7C%0D%0A%7C%20%5B%20%5D%20%7C%20Payroll%20and%20PAYE%20check%20%7C%0D%0A%7C%20%5B%20%5D%20%7C%20Handover%20support%20%28new%20clerk%20%2F%20RFO%29%20%7C%0D%0A%7C%20%5B%20%5D%20%7C%20Other%20%28describe%20below%29%20%7C%0D%0A%0D%0ACOUNCIL%20READINESS%20%28change%20%5B%20%5D%20to%20%5BX%5D%20for%20what%20you%20have%20to%20hand%29%0D%0A%7C%20Ready%20%7C%20Item%20%7C%0D%0A%7C%20%5B%20%5D%20%7C%20Cash%20book%20and%20bank%20statements%20for%20the%20year%20%7C%0D%0A%7C%20%5B%20%5D%20%7C%20Minutes%20of%20every%20meeting%2C%20signed%20%7C%0D%0A%7C%20%5B%20%5D%20%7C%20Invoices%20and%20payment%20authorisations%20%7C%0D%0A%7C%20%5B%20%5D%20%7C%20Budget%20and%20precept%20resolution%20%7C%0D%0A%7C%20%5B%20%5D%20%7C%20Asset%20register%20%7C%0D%0A%7C%20%5B%20%5D%20%7C%20Insurance%20schedule%20and%20certificate%20%7C%0D%0A%7C%20%5B%20%5D%20%7C%20Latest%20risk%20assessment%2C%20with%20the%20minute%20that%20approved%20it%20%7C%0D%0A%7C%20%5B%20%5D%20%7C%20Standing%20orders%20and%20financial%20regulations%20%7C%0D%0A%7C%20%5B%20%5D%20%7C%20Payroll%20and%20PAYE%20records%20%7C%0D%0A%0D%0AANYTHING%20ELSE%20I%20SHOULD%20KNOW%0D%0A">Request a quote</a>
+          <span class="hint">Opens your email app with a short form to complete</span>
         </div>
       </div>
     </div>
@@ -416,24 +416,29 @@
     }
     boxes.forEach(function (b) { b.addEventListener('change', update); });
 
-    var btn = document.getElementById('copy');
-    var state = document.getElementById('copystate');
-    var email = document.getElementById('email');
-    btn.addEventListener('click', function () {
-      function fallback() {
-        var r = document.createRange();
-        r.selectNodeContents(email);
-        var s = window.getSelection();
-        s.removeAllRanges();
-        s.addRange(r);
-        state.textContent = 'Address selected. Copy it with your keyboard.';
-      }
-      try {
-        navigator.clipboard.writeText(email.textContent.trim()).then(function () {
-          state.textContent = 'Copied';
-        }, fallback);
-      } catch (e) { fallback(); }
-    });
+    var quote = document.getElementById('quote');
+    var SERVICES = ["Annual internal audit", "Interim visit (mid-year)", "Governance review", "Risk and insurance review", "Payroll and PAYE check", "Handover support (new clerk / RFO)", "Other (describe below)"];
+    var READY = ["Cash book and bank statements for the year", "Minutes of every meeting, signed", "Invoices and payment authorisations", "Budget and precept resolution", "Asset register", "Insurance schedule and certificate", "Latest risk assessment, with the minute that approved it", "Standing orders and financial regulations", "Payroll and PAYE records"];
+    function buildBody() {
+      var rows = function (a) { return a.map(function (k) { return '| ' + k + ' | |'; }); };
+      var L = ['Please complete the Response column (or type after each colon) and send.', '',
+        'REQUESTOR DETAILS', '| Item | Response |']
+        .concat(rows(['Name', 'Role (clerk, RFO, councillor)', 'Email', 'Phone', 'Best time to call']), ['',
+        'COUNCIL DETAILS', '| Item | Response |'],
+        rows(['Council name', 'County borough', 'Annual precept (GBP)', 'Total spending last year (GBP)', 'Number of staff', 'Number of bank accounts', 'Facilities run (hall, allotments, etc.)', 'Financial year end', 'Annual Return due date', 'Preferred audit dates']), ['',
+        'SERVICES REQUESTED (change [ ] to [X])', '| Tick | Service |'],
+        SERVICES.map(function (k) { return '| [ ] | ' + k + ' |'; }), ['',
+        'COUNCIL READINESS (change [ ] to [X] for what you have to hand)', '| Ready | Item |'],
+        READY.map(function (k, i) { return '| ' + (boxes[i] && boxes[i].checked ? '[X]' : '[ ]') + ' | ' + k + ' |'; }), ['',
+        'ANYTHING ELSE I SHOULD KNOW', '']);
+      return L.join('\r\n');
+    }
+    function updateQuote() {
+      quote.href = 'mailto:gjm.auditor@gmail.com?subject=' + encodeURIComponent('Service/Quote Request') +
+        '&body=' + encodeURIComponent(buildBody());
+    }
+    boxes.forEach(function (b) { b.addEventListener('change', updateQuote); });
+    updateQuote();
   })();
 </script>
 

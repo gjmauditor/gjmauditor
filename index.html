@@ -66,6 +66,7 @@
     background: var(--pen); color: var(--on-pen);
   }
   .btn.ghost { background: transparent; color: var(--fg); border-color: var(--fg); }
+  .btn.quote-btn, .btn.quote-btn:hover, .btn.quote-btn:focus { background: #C1272D; border-color: #C1272D; color: #FFFFFF; font-weight: 700; }
   .btn:hover { filter: brightness(1.08); }
 
   /* header */
@@ -214,7 +215,7 @@
         <h1>Independent internal audit for community and town councils in South Wales</h1>
         <p class="lede">A clear, proportionate audit of your council's books and controls, finished in time for your Annual Return and written so your clerk and councillors can act on it.</p>
         <div class="actions">
-          <a class="btn" href="#contact">Request a quote</a>
+          <a class="btn quote-btn" href="#contact">Request a quote</a>
           <a class="btn ghost" href="#checks">See what I check</a>
         </div>
         <ul class="facts">
@@ -371,7 +372,7 @@
       <div>
         <p class="label">Contact</p>
         <h2 style="margin:0.7rem 0 1.1rem">Ask for a quote.</h2>
-        <p style="color:var(--band-muted);max-width:30rem">Fill in the short form and I will reply with a fixed fee and a proposed timetable. It helps to have these to hand:</p>
+        <p style="color:var(--band-muted);max-width:30rem">Fill in the short form and I will reply with a fixed fee. It helps to have these to hand:</p>
         <ul class="send-list">
           <li>Your council's name and county borough</li>
           <li>Annual precept and total spending last year</li>
@@ -381,11 +382,8 @@
         </ul>
       </div>
       <div class="contact-card">
-        <dl>
-          <div><dt>Hours</dt><dd>Monday to Friday, 9am to 5pm</dd></div>
-        </dl>
         <div class="copyrow quoterow">
-          <a class="btn ghost" id="quote" href="https://tally.so/r/OQ5XX8" target="_blank" rel="noopener" data-tally-open="OQ5XX8" data-tally-emoji-text="👋" data-tally-emoji-animation="wave">Request a quote</a>
+          <a class="btn quote-btn" id="quote" href="https://tally.so/r/OQ5XX8" target="_blank" rel="noopener" data-tally-open="OQ5XX8" data-tally-emoji-text="👋" data-tally-emoji-animation="wave">Request a quote</a>
           <span class="hint">Opens a short online form</span>
         </div>
       </div>

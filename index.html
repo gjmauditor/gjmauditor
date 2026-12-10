@@ -7,14 +7,15 @@
 <style>
   /* Layout: left-aligned editorial page. The hero pairs the headline with an auditor's working paper, ticked in red pen. Slate bands break up the paper-white sections. */
   :root {
-    --bg: #F2F4F2;
+    --bg: #F3F5F8;
     --surface: #FFFFFF;
-    --fg: #16201D;
-    --muted: #50605B;
-    --line: #D1D9D5;
-    --band: #1E3530;
-    --band-fg: #EAF0EE;
-    --band-muted: #AFC0BA;
+    --fg: #14202E;
+    --muted: #46566A;
+    --line: #D0D8E2;
+    --band: #13294B;
+    --band-fg: #EEF3FA;
+    --band-muted: #BCCADD;
+    --amber: #FFC857;
     --pen: #C1272D;
     --on-pen: #FFFFFF;
     --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
@@ -23,14 +24,14 @@
   }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
-      --bg: #0E1513; --surface: #151F1C; --fg: #E4EAE8; --muted: #9DABA6; --line: #2A3833;
-      --band: #0A1210; --band-fg: #E4EAE8; --band-muted: #93A39D; --pen: #F0575C; --on-pen: #1A0B0B;
+      --bg: #0D141C; --surface: #141E2A; --fg: #E6EDF5; --muted: #A9B8CA; --line: #2A3849;
+      --band: #0A1220; --band-fg: #E6EDF5; --band-muted: #A4B4C8; --pen: #F0575C; --on-pen: #1A0B0B;
       color-scheme: dark;
     }
   }
   :root[data-theme="dark"] {
-    --bg: #0E1513; --surface: #151F1C; --fg: #E4EAE8; --muted: #9DABA6; --line: #2A3833;
-    --band: #0A1210; --band-fg: #E4EAE8; --band-muted: #93A39D; --pen: #F0575C; --on-pen: #1A0B0B;
+    --bg: #0D141C; --surface: #141E2A; --fg: #E6EDF5; --muted: #A9B8CA; --line: #2A3849;
+    --band: #0A1220; --band-fg: #E6EDF5; --band-muted: #A4B4C8; --pen: #F0575C; --on-pen: #1A0B0B;
     color-scheme: dark;
   }
 
@@ -243,6 +244,40 @@
     #services { padding-top: 4.5rem; }
   }
   @media (prefers-reduced-motion: reduce) { .js .rv { opacity: 1; transform: none; transition: none; } .service { transition: none; } }
+
+  /* ---- colour-blind-safe layer ----
+     Blue neutrals replace the green/red pairing. Dark areas use amber (strong luminance and hue contrast for every type of colour blindness) instead of red.
+     Red is only used on light backgrounds or with a white outline, and it never carries meaning on its own: ticks, circled R1, labels and text all say the same thing. */
+  header { border-bottom-color: var(--amber); }
+  header .brand .role, .brand .role { border-top-color: var(--amber); }
+  header .brand svg .tk { stroke: var(--pen); }
+  .hero .facts li::before, .band .checks li::before { border-color: var(--amber); }
+  .band .intro .label::before { background: var(--amber); }
+  .hero h1 .hl { background: linear-gradient(transparent 88%, var(--amber) 88%); padding-inline: 0.04em; }
+
+  /* buttons on dark areas get a white edge so they stay visible whatever the hue */
+  header .btn.quote-btn, header .btn.quote-btn:hover, header .btn.quote-btn:focus,
+  .hero .btn.quote-btn, .hero .btn.quote-btn:hover, .hero .btn.quote-btn:focus { border-color: #FFFFFF; }
+
+  /* focus rings: strong and not red */
+  a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--fg); outline-offset: 3px; box-shadow: 0 0 0 6px var(--surface); }
+  header a:focus-visible, .hero a:focus-visible, .band a:focus-visible { outline-color: var(--amber); box-shadow: none; }
+
+  /* links in running text and open FAQ items are not distinguished by colour alone */
+  main p a, footer a { text-decoration: underline; text-underline-offset: 3px; }
+  details[open] > summary { text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 2px; }
+
+  /* progress meter: add a pattern so it reads without colour, and keep the numeric count */
+  .meter i { background: repeating-linear-gradient(135deg, var(--pen) 0 8px, var(--fg) 8px 12px); }
+
+  @media (prefers-contrast: more) {
+    :root { --muted: var(--fg); --line: #6B7A8C; }
+    .band .label, .band .intro p, .checks span, .hero .lede { color: #FFFFFF; }
+  }
+  @media (forced-colors: active) {
+    .btn, .service, .stat, .paper, .ready, .contact-card { border: 2px solid CanvasText; }
+    .hero h1 .hl { background: none; text-decoration: underline; text-decoration-thickness: 6px; text-underline-offset: 6px; }
+  }
 </style>
 
 <header>

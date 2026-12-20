@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html><head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>G J Morris Internal Auditor (Wales)</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -278,6 +278,53 @@
     .btn, .service, .stat, .paper, .ready, .contact-card { border: 2px solid CanvasText; }
     .hero h1 .hl { background: none; text-decoration: underline; text-decoration-thickness: 6px; text-underline-offset: 6px; }
   }
+
+    /* WINTER CHRISTMAS EDITION: festive, restrained and accessible */
+    :root {
+      --bg: #F1F7F7; --surface: #FFFFFF; --fg: #14342F;
+      --muted: #42615B; --line: #CEDFDA; --band: #103C35;
+      --band-fg: #F5FAF7; --band-muted: #D0E5DD;
+      --amber: #F0C76B; --pen: #B32B3C; --on-pen: #FFFFFF;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #0C201D; --surface: #17332D; --fg: #EFF9F4;
+        --muted: #C3DDD4; --line: #35534C; --band: #09251F;
+        --band-fg: #F5FAF7; --band-muted: #D0E5DD;
+        --amber: #F0C76B; --pen: #F07883; --on-pen: #211013;
+      }
+    }
+    :root[data-theme="dark"] {
+      --bg: #0C201D; --surface: #17332D; --fg: #EFF9F4;
+      --muted: #C3DDD4; --line: #35534C; --band: #09251F;
+      --band-fg: #F5FAF7; --band-muted: #D0E5DD;
+      --amber: #F0C76B; --pen: #F07883; --on-pen: #211013;
+    }
+    header { border-bottom-color: var(--amber); box-shadow: 0 5px 22px rgba(0,0,0,.12); }
+    header::after { content: ''; display: block; height: 5px; background: repeating-linear-gradient(115deg,#FCF6E7 0 18px,#B32B3C 18px 36px,#FCF6E7 36px 54px,#246E56 54px 72px); }
+    .hero { position: relative; isolation: isolate; overflow: hidden; background: linear-gradient(125deg,#082B29,#174B40 65%,#255C4D); }
+    .hero::before { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: .38;
+      background-image: radial-gradient(circle,#fff 1.5px,transparent 2px),radial-gradient(circle,#FFFFFF 1px,transparent 2px),radial-gradient(circle,#F0C76B 1.5px,transparent 2px);
+      background-size: 123px 116px, 167px 145px, 241px 182px;
+      background-position: 14px 18px, 72px 68px, 33px 64px;
+    }
+    .hero::after { content: '❄'; position:absolute; right: 5%; top: 1rem; color: rgba(235,255,250,.12); font-size: clamp(10rem, 27vw, 24rem); line-height: 1; pointer-events:none; z-index: -1; }
+    .winter-tag { display: inline-flex; align-items:center; gap:.65rem; padding:.4rem .85rem; border: 1px solid rgba(240,199,107,.6); background:rgba(240,199,107,.11); border-radius:99px; color:#FFE3A2; font:600 .77rem var(--font-mono); text-transform:uppercase; letter-spacing:.1em; }
+    .winter-tag .flake { color: #E7FAFF; font-size:1.1rem; }
+    .hero h1 .hl { background:linear-gradient(transparent 88%,var(--amber) 88%); }
+    .hero .paper { border:1px solid #D5E6DE; box-shadow: 0 30px 60px -20px rgba(0,0,0,.5), 0 0 0 7px rgba(240,199,107,.14); }
+    .paper-head { border-bottom-color: var(--pen); }
+    .statgrid, .service, .ready, .contact-card { border-radius: 8px; }
+    .statgrid { border-top-color:var(--amber); }
+    .service { border-top-color:var(--pen); }
+    .band { background:linear-gradient(135deg,#103C35,#082B29); }
+    .quote-btn, .btn.quote-btn, .btn.quote-btn:hover, .btn.quote-btn:focus { background:#B32B3C; border-color:#B32B3C; color:white; }
+    header .btn.quote-btn, .hero .btn.quote-btn { border-color:#FFE3A2; }
+    .seasonal-note { display:flex; align-items:center; justify-content:center; gap:.65rem; flex-wrap:wrap; text-align:center; background:#E5F0EB; color:#20473C; padding:.75rem 1rem; border-top:1px solid #D1E1D9; border-bottom:1px solid #D1E1D9; font-size:.88rem; }
+    .seasonal-note strong { color:#912235; }
+    :root[data-theme="dark"] .seasonal-note { background:#17392F; color:#F0F9F4; border-color:#35534C; }
+    @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) .seasonal-note { background:#17392F; color:#F0F9F4; border-color:#35534C; } }
+    @media (max-width:600px) { .hero::after { right:-2rem; top:2rem; opacity:.65; } .winter-tag { font-size:.69rem; } }
 </style>
 
 <header>
@@ -308,7 +355,7 @@
   <div class="hero">
     <div class="wrap">
       <div>
-        <p class="label"></p>
+        <p class="winter-tag"><span class="flake" aria-hidden="true">❄</span> Winter greetings from Gary Morris <span aria-hidden="true">✦</span></p>
         <h1>Independent internal audit for community and town councils in <span class="hl">Wales</span></h1>
         <p class="lede">A clear, proportionate audit of your council's books and controls, finished in time for your Annual Return and written so your clerk and councillors can act on it.</p>
         <div class="actions">
@@ -334,6 +381,7 @@
     </div>
   </div>
 
+  <div class="seasonal-note" aria-label="Seasonal greeting"><span aria-hidden="true">❄</span><strong>Season’s greetings!</strong> Wishing councils across Wales a peaceful Christmas and a happy New Year. <span aria-hidden="true">❄</span></div>
   <div class="stats" aria-label="At a glance">
     <div class="wrap">
       <div class="statgrid">
@@ -517,6 +565,51 @@
       entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
     }, { threshold: 0.12 });
     els.forEach(function (e) { io.observe(e); });
+  })();
+</script>
+
+<canvas id="snow" aria-hidden="true" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:60"></canvas>
+<script>
+  (function () {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var c = document.getElementById('snow'), x = c.getContext('2d');
+    var w, h, dpr, flakes = [], t = 0;
+    function size() {
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      w = window.innerWidth; h = window.innerHeight;
+      c.width = w * dpr; c.height = h * dpr;
+      x.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var n = Math.round(Math.min(140, Math.max(40, w / 11)));
+      while (flakes.length < n) flakes.push(make(true));
+      flakes.length = n;
+    }
+    function make(anywhere) {
+      var r = 1.5 + Math.random() * 3.5;
+      return { x: Math.random() * w, y: anywhere ? Math.random() * h : -10, r: r,
+               vy: 0.4 + r * 0.22, sway: 10 + Math.random() * 25, ph: Math.random() * 6.28,
+               sp: 0.003 + Math.random() * 0.006, a: 0.6 + Math.random() * 0.4 };
+    }
+    function frame() {
+      t++;
+      x.clearRect(0, 0, w, h);
+      for (var i = 0; i < flakes.length; i++) {
+        var f = flakes[i];
+        f.y += f.vy;
+        var px = f.x + Math.sin(t * f.sp * 6 + f.ph) * f.sway;
+        if (f.y > h + 10) { flakes[i] = make(false); continue; }
+        x.beginPath();
+        x.arc(px, f.y, f.r, 0, 6.2832);
+        x.fillStyle = 'rgba(255,255,255,' + f.a + ')';
+        x.shadowColor = 'rgba(120,170,200,.55)';
+        x.shadowBlur = 3;
+        x.fill();
+      }
+      requestAnimationFrame(frame);
+    }
+    window.addEventListener('resize', size);
+    size();
+    document.addEventListener('visibilitychange', function () {});
+    requestAnimationFrame(frame);
   })();
 </script>
 

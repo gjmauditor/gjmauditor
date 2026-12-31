@@ -3,7 +3,7 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
   /* Layout: left-aligned editorial page. The hero pairs the headline with an auditor's working paper, ticked in red pen. Slate bands break up the paper-white sections. */
   :root {
@@ -278,6 +278,129 @@
     .btn, .service, .stat, .paper, .ready, .contact-card { border: 2px solid CanvasText; }
     .hero h1 .hl { background: none; text-decoration: underline; text-decoration-thickness: 6px; text-underline-offset: 6px; }
   }
+  /* ---- "Slate, heather and gold" theme ---- */
+  :root {
+    --bg:#F8F4EC; --surface:#FFFDF8; --fg:#221D35; --muted:#5B546E; --line:#E3D9C6;
+    --band:#1B1733; --band-fg:#F8F1E4; --band-muted:#CFC5DC; --amber:#EBC46D;
+    --pen:#7A2E5D; --on-pen:#FFFFFF; --accent:#7A2E5D;
+    --font-display:"Fraunces", Georgia, "Times New Roman", serif;
+  }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+    --bg:#110F1F; --surface:#1C1931; --fg:#F3ECDF; --muted:#BDB4CE; --line:#353052;
+    --band:#1B1733; --pen:#EBC46D; --on-pen:#1B1733; --accent:#EBC46D; color-scheme:dark; } }
+  :root[data-theme="dark"] {
+    --bg:#110F1F; --surface:#1C1931; --fg:#F3ECDF; --muted:#BDB4CE; --line:#353052;
+    --band:#1B1733; --pen:#EBC46D; --on-pen:#1B1733; --accent:#EBC46D; color-scheme:dark; }
+
+  body { background:radial-gradient(60rem 40rem at 100% 35%, rgba(122,46,93,.09), transparent 70%), radial-gradient(50rem 40rem at 0 70%, rgba(201,154,62,.12), transparent 70%), var(--bg); }
+  h1,h2,h3,.stat b,.stage::before,.brand .name { font-optical-sizing:auto; }
+  h1,h2 { font-weight:600; letter-spacing:-.022em; }
+  h3 { font-weight:600; }
+  ::selection { background:#EBC46D; color:#1B1733; }
+
+  /* gold buttons */
+  .btn { border-radius:999px; transition:transform .2s, box-shadow .2s, filter .2s; }
+  .btn.quote-btn, .btn.quote-btn:hover, .btn.quote-btn:focus,
+  header .btn.quote-btn, header .btn.quote-btn:hover, header .btn.quote-btn:focus,
+  .hero .btn.quote-btn, .hero .btn.quote-btn:hover, .hero .btn.quote-btn:focus,
+  nav a.btn, nav a.btn:hover {
+    background:linear-gradient(135deg,#F8E0A0,#E7BC5E 55%,#CF9D3F); color:#1B1733; border-color:#FBE9B8;
+    box-shadow:0 10px 26px -10px rgba(207,157,63,.75); }
+  .btn.quote-btn:hover { transform:translateY(-2px); box-shadow:0 16px 32px -10px rgba(207,157,63,.9); }
+
+  header { background:rgba(27,23,51,.94); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); border-bottom:1px solid rgba(235,196,109,.55); }
+  header .brand svg .sq { fill:#EBC46D; rx:14px; }
+  header .brand svg .gl { fill:#1B1733; }
+  header .brand svg .tk { stroke:#7A2E5D; }
+  .brand .name { font-weight:600; }
+
+  /* hero: dusk sky over layered hills */
+  .hero { position:relative; isolation:isolate; overflow:hidden;
+    background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%201440%20260%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20fill%3D%27%234B3A6B%27%20d%3D%27M0%20150C140%20120%20230%2040%20370%2062S600%20150%20760%20118%201010%2020%201160%2048%201350%20118%201440%2092V260H0Z%27/%3E%3Cpath%20fill%3D%27%2333294F%27%20d%3D%27M0%20190C170%20190%20280%20112%20450%20132S720%20208%20900%20172%201190%2096%201440%20160V260H0Z%27/%3E%3Cpath%20fill%3D%27%23211C39%27%20d%3D%27M0%20232C220%20196%20380%20236%20600%20224S960%20176%201140%20204%201340%20232%201440%20214V260H0Z%27/%3E%3C/svg%3E") bottom center/100% 220px no-repeat,
+      radial-gradient(circle at 82% 12%, rgba(235,196,109,.30), transparent 28rem),
+      radial-gradient(ellipse at 8% 75%, rgba(176,82,135,.45), transparent 36rem),
+      linear-gradient(180deg,#14112A 0%,#2A2150 60%,#5B3566 100%); }
+  .hero::before { content:""; position:absolute; inset:0 0 45% 0; z-index:-1; pointer-events:none; opacity:.55;
+    background-image:radial-gradient(1px 1px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 140px 90px,#FBE9B8,transparent),radial-gradient(1.5px 1.5px at 230px 50px,#fff,transparent),radial-gradient(1px 1px at 90px 160px,#fff,transparent);
+    background-size:290px 210px; }
+  .hero .wrap { padding-bottom:9.5rem; }
+  .hero h1 { font-weight:600; letter-spacing:-.028em; }
+  .hero h1 .hl { font-style:italic; color:#F4D585; background:linear-gradient(transparent 90%, rgba(235,196,109,.8) 90% 95%, transparent 95%); }
+  .hero .btn.ghost { border-color:rgba(248,241,228,.55); }
+
+  /* working paper, on warm parchment in both modes */
+  .hero .paper { --surface:#FFFBF1; --fg:#221D35; --muted:#645C73; --line:#E8DCC2; --pen:#7A2E5D;
+    background:#FFFBF1; color:var(--fg); border-radius:10px; overflow:hidden; border-top:6px solid #EBC46D;
+    box-shadow:0 40px 70px -28px rgba(8,5,24,.85), 0 0 0 1px rgba(235,196,109,.35); }
+
+  .statgrid { border:1px solid var(--line); border-top:4px solid #EBC46D; border-radius:14px; overflow:hidden; box-shadow:0 28px 55px -30px rgba(27,23,51,.65); }
+  .stat b { color:var(--accent); font-weight:600; }
+
+  .intro .label::before { background:linear-gradient(90deg,#B8862F,#EBC46D); }
+  .service { border-radius:14px; border-top:1px solid var(--line); position:relative; overflow:hidden; padding:1.9rem 1.6rem; }
+  .service::before { content:""; position:absolute; inset:0 0 auto; height:5px; background:linear-gradient(90deg,#7A2E5D,#C99A3E,#F4D585); }
+  .service:hover { box-shadow:0 24px 40px -24px rgba(72,40,90,.55); }
+  .service .label { color:var(--accent); }
+
+  .band { background:radial-gradient(45rem 30rem at 100% 0, rgba(176,82,135,.32), transparent 70%), radial-gradient(40rem 30rem at 0 100%, rgba(235,196,109,.14), transparent 70%), var(--band); }
+  .band h2 { color:#FBF3E2; }
+  .checks li { border-bottom-color:rgba(235,196,109,.25); }
+  .checks strong { font-family:var(--font-display); font-weight:600; font-size:1.15rem; }
+
+  .year { border-top:0; background:linear-gradient(90deg,#7A2E5D,#C99A3E,#F4D585) top/100% 3px no-repeat; }
+  .stage::before { font-weight:500; font-style:italic; color:var(--accent); }
+
+  .councils li { border-radius:999px; }
+  .ready { border-radius:16px; box-shadow:0 24px 45px -32px rgba(27,23,51,.6); }
+  summary::after { color:var(--accent); }
+  .contact-card { border-top-color:#EBC46D; border-radius:16px; box-shadow:0 30px 55px -28px rgba(0,0,0,.7); }
+
+  #contact { position:relative; padding-bottom:13rem; }
+  #contact::after { content:""; position:absolute; inset:auto 0 0; height:160px; background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%201440%20260%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20fill%3D%27%234B3A6B%27%20d%3D%27M0%20150C140%20120%20230%2040%20370%2062S600%20150%20760%20118%201010%2020%201160%2048%201350%20118%201440%2092V260H0Z%27/%3E%3Cpath%20fill%3D%27%2333294F%27%20d%3D%27M0%20190C170%20190%20280%20112%20450%20132S720%20208%20900%20172%201190%2096%201440%20160V260H0Z%27/%3E%3Cpath%20fill%3D%27%23211C39%27%20d%3D%27M0%20232C220%20196%20380%20236%20600%20224S960%20176%201140%20204%201340%20232%201440%20214V260H0Z%27/%3E%3C/svg%3E") center/100% 100% no-repeat; pointer-events:none; }
+
+  @media (max-width:860px) { .hero { background-size:100% 150px,auto,auto,auto; } .hero .wrap { padding-bottom:8rem; } #contact { padding-bottom:10rem; } #contact::after { height:110px; } }
+  @media (forced-colors: active) { .hero::before, #contact::after { display:none; } }
+  @media (prefers-reduced-motion: reduce) { .btn, .btn.quote-btn:hover { transition:none; transform:none; } }
+  /* ---- accountancy theme: ledger paper, ink, double rules, green baize ---- */
+  :root { --bg:#F4F6E9; --surface:#FDFCF4; --fg:#14243F; --muted:#4C5669; --line:#CBD8C4;
+    --band:#143D30; --band-fg:#F6F1DC; --band-muted:#C8D6C4; --amber:#E4C46A; --pen:#A3242B; --accent:#A3242B;
+    --font-display:"Libre Caslon Text", Georgia, "Times New Roman", serif; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+    --bg:#0E1512; --surface:#17211C; --fg:#EEF0E0; --muted:#B4C0B0; --line:#32453A; --band:#143D30; --pen:#E4C46A; --on-pen:#14243F; --accent:#E4C46A; } }
+  :root[data-theme="dark"] { --bg:#0E1512; --surface:#17211C; --fg:#EEF0E0; --muted:#B4C0B0; --line:#32453A; --band:#143D30; --pen:#E4C46A; --on-pen:#14243F; --accent:#E4C46A; }
+  body { background:repeating-linear-gradient(transparent 0 31px,rgba(52,112,150,.16) 31px 32px), var(--bg); }
+  h1,h2 { font-weight:700; letter-spacing:-.015em; }
+  header { background:#10261F; border-bottom:6px double #E4C46A; }
+  header .brand svg .sq { fill:#E4C46A; rx:2px; } header .brand svg .gl { fill:#10261F; } header .brand svg .tk { stroke:#A3242B; }
+  .btn { border-radius:3px; }
+  .btn.quote-btn, .btn.quote-btn:hover, .btn.quote-btn:focus,
+  header .btn.quote-btn, header .btn.quote-btn:hover, header .btn.quote-btn:focus,
+  .hero .btn.quote-btn, .hero .btn.quote-btn:hover, .hero .btn.quote-btn:focus,
+  nav a.btn, nav a.btn:hover { background:#E4C46A; border-color:#F6E4AE; color:#14243F; box-shadow:0 8px 20px -12px rgba(0,0,0,.7); }
+  .hero { background:repeating-linear-gradient(transparent 0 31px,rgba(255,255,255,.07) 31px 32px), radial-gradient(ellipse at 50% 30%,#1F5945,#0F2E24 80%); }
+  .hero::before { display:none; }
+  .hero .wrap { padding-bottom:7.5rem; }
+  .hero h1 .hl { color:#F0D488; font-style:normal; background:none; border-bottom:6px double #E4C46A; }
+  .hero .paper { --fg:#14243F; --muted:#545E70; --line:#C5D8D9; --pen:#A3242B; background:#FDFCF0; border-radius:2px; border-top:0; }
+  .paper-head { border-bottom:4px double var(--fg); }
+  .row { position:relative; }
+  .row::after { content:""; position:absolute; inset:0 auto 0 3.3rem; width:4px; border-inline:1px solid rgba(163,36,43,.45); }
+  .statgrid { border-radius:2px; border-top:6px double var(--accent); }
+  .stat b { font-variant-numeric:tabular-nums; border-bottom:4px double currentColor; align-self:flex-start; padding-bottom:.15em; color:var(--accent); }
+  .service, .ready, .contact-card { border-radius:2px; }
+  .service::before { display:none; }
+  .service { border-top:6px double var(--accent); }
+  .ready { background:repeating-linear-gradient(transparent 0 31px,rgba(52,112,150,.16) 31px 32px), var(--surface); }
+  .contact-card { border-top:6px double #A3242B; }
+  .band { background:repeating-linear-gradient(transparent 0 31px,rgba(255,255,255,.06) 31px 32px), var(--band); }
+  .checks li { border-bottom:1px solid rgba(228,196,106,.35); }
+  .intro .label::before, .band .intro .label::before { content:"£"; width:auto; height:auto; background:none; font:700 1.1rem var(--font-display); color:inherit; vertical-align:baseline; }
+  .year { background:none; border-top:6px double var(--accent); }
+  .stage::before { font-style:normal; }
+  footer { border-top:6px double var(--line); }
+  #contact::after { display:none; }
+  #contact { padding-bottom:5.5rem; }
+  @media (min-width:1200px) { body { background:linear-gradient(90deg,transparent 0 22px,rgba(176,42,48,.45) 22px 23px,transparent 23px 27px,rgba(176,42,48,.45) 27px 28px,transparent 28px) fixed, repeating-linear-gradient(transparent 0 31px,rgba(52,112,150,.16) 31px 32px), var(--bg); } }
 </style>
 
 <header>
@@ -454,7 +577,7 @@
         <details><summary>How long does an audit take?</summary><p>For a small council it is usually a day or less of my time, plus a short report. Larger councils with staff, halls and several bank accounts take longer. I give you a fixed fee once I know the size of the job.</p></details>
         <details><summary>Can the audit be done remotely?</summary><p>Yes. The audit is carried out remotely, with records shared securely.</p></details>
         <details><summary>What happens if you find a problem?</summary><p>The clerk hears first, with a clear explanation and a suggested fix. Anything that needs to be recorded goes into the report to the council, ranked so the urgent points come first. Most findings are tidy-ups, not crises.</p></details>
-        <details><summary>How is the fee worked out?</summary><p>It depends on the council's annual spending, how many bank accounts and staff it has, whether it runs a hall or other facilities, and whether you want an interim check. You get one fixed fee in writing before any work starts.</p></details>
+        <details><summary>How is the fee worked out?</summary><p>It depends on the council's annual turnover, how many bank accounts and staff it has, whether it runs a hall or other facilities, essentially the size and complexity of the council. You get one fixed fee in writing before any work starts.</p></details>
       </div>
     </div>
   </section>
@@ -522,19 +645,4 @@
 
 <script async src="https://tally.so/widgets/embed.js"></script>
 
-<style id="gravitas-theme">
-html:root:root{--bg:#F4F1EA;--surface:#FBF9F4;--fg:#17181A;--muted:#4A4B4F;--line:#CFC8BA;--band:#17181A;--band-fg:#F4F1EA;--band-muted:#C9C5BC;--amber:#B99B62;--pen:#6E1423;--on-pen:#FFFFFF}
-@media (prefers-color-scheme:dark){html:root:root:not([data-theme="light"]){--bg:#0F1011;--surface:#1A1B1D;--fg:#EFEBE2;--muted:#B9B5AC;--line:#393A3D;--band:#08090A;--pen:#D98C97;--on-pen:#220409}}
-html:root:root[data-theme="dark"]{--bg:#0F1011;--surface:#1A1B1D;--fg:#EFEBE2;--muted:#B9B5AC;--line:#393A3D;--band:#08090A;--pen:#D98C97;--on-pen:#220409}
-html body,html body h1,html body h2,html body h3,html body .btn{font-family:"Libre Caslon Text",Baskerville,"Palatino Linotype",Georgia,serif}
-html body .btn{border-radius:0}
-html body .btn.quote-btn,html body .btn.quote-btn:hover,html body .btn.quote-btn:focus{background:#6E1423;border-color:#B99B62;color:#FFF}
-header{border-bottom:4px double var(--amber)}
-.brand .role{border-top-color:var(--amber)}
-.brand svg .tk{stroke:#6E1423}
-.hero{background:var(--band)}
-html body .hero h1{font-weight:400;letter-spacing:0}
-.hero .hl,.hero .facts li::before{color:var(--amber);border-color:var(--amber)}
-html body .paper{border-radius:0!important;border:1px solid var(--amber)!important;outline:1px solid var(--amber);outline-offset:6px;box-shadow:none!important;transform:none!important}
-</style>
 </body></html>
